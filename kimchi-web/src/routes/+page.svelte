@@ -1,14 +1,14 @@
 
 
 <div class="flex justify-between bg-pink-200 h-screen">
-    <div class="bg-pink-100 w-200 h-9/10 m-4 rounded-xl shadow-xl shadow-fuchsia-800/20">
+    <div class="bg-pink-100 w-200 h-9/10 m-4 rounded-xl shadow-xl shadow-fuchsia-800/20 overflow-y-scroll scrollbar-thin scrollbar-thumb-pink-300 scrollbar-track-pink-200 scroll-mx-1">
         <div class="flex flex-col items-center m-2">
-            <h1 class="font-serif text-2xl font-bold text-pink-500">me 𐔌՞꜆.  ̫.꜀՞𐦯</h1>
+            <h1 class="font-serif text-2xl font-bold text-pink-500 flex-col">me 𐔌՞꜆.  ̫.꜀՞𐦯</h1>
             <hr class="border-pink-400 w-3/4 my-2">
-            <div class="flex-col">
-                <div class="bg-pink-400 w-3/4 h-1/3">
-                    photo here
-                </div>
+            <div class="flex-col items-center justify-center">
+                <img src="src/lib/assets/nbhdback.jpg" alt="kimchi" class="my-1 w-full h-full object-cover justify-center flex border-2 border-pink-400">
+                <img src="src/lib/assets/homeme.jpg" alt="kimchi" class="my-1 w-full h-full object-cover justify-center flex border-2 border-pink-400">
+                <img src="src/lib/assets/carme.jpg" alt="kimchi" class="my-1 w-full h-full object-cover justify-center flex border-2 border-pink-400">
             </div>
         </div>
     </div>
